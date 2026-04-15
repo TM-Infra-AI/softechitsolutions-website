@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<form url="default_form.php"
+ window="_self"
+ method="POST"
+ fontname="MS Sans Serif"
+ width="512"
+ height="334"
+ bkcolor="0xFFFFFF"
+ transparent="f"
+ fontcolor="0x000000"
+ outlinecolor="0xFFFFFF"
+ themecolor="0xFFFF99"
+ fontcolor2="#000000"
+ bkcolor2="#FFFFFF"
+ includeresults="false"
+ emailuser="true"
+ verifymessage="The E-Mail address you entered does not match !"
+ reqmessage="One or More Fields are Required"
+ transition="0"
+ autoresponseincluderesults="f"
+ autoresponseaddtotop="f"
+ usephp="true"
+ disableclicktoactiveprompt="true"
+ extensions="*.txt;*.gif;*.jpg;*.jpeg;*.zip;*.doc;*.png;*.pdf;*.rtf"
+>
+
+<hidden
+ name="subject"
+ value="My Contact Form"
+></hidden>
+
+<image
+ image="support.jpeg"
+ x="286"
+ y="11"
+></image>
+
+<textinput
+ name="Name"
+ x="8"
+ y="64"
+ w="175"
+ h="22"
+ initvalue=""
+ bkcolor="0xFFFFFF"
+  fontname="Arial"
+  fontcolor="0x000000"
+ editable="true"
+>
+</textinput>
+
+<textinput
+ name="E-mail"
+ x="8"
+ y="124"
+ w="175"
+ h="22"
+ initvalue=""
+ bkcolor="0xFFFFFF"
+  fontname="Arial"
+  fontcolor="0x000000"
+ emailbox="true"
+ editable="true"
+  restrict="email"
+>
+</textinput>
+
+<textinput
+ name="Subject"
+ x="8"
+ y="184"
+ w="175"
+ h="22"
+ initvalue=""
+ bkcolor="0xFFFFFF"
+  fontname="Arial"
+  fontcolor="0x000000"
+ editable="true"
+>
+</textinput>
+
+<textinput
+ name="Phone no"
+ x="8"
+ y="244"
+ w="175"
+ h="22"
+ initvalue=""
+ bkcolor="0xFFFFFF"
+  fontname="Arial"
+  fontcolor="0x000000"
+ editable="true"
+  restrict="phone"
+>
+</textinput>
+
+<textarea
+ name="Message"
+ x="198"
+ y="124"
+ w="310"
+ h="143"
+ initvalue=""
+ wordwrap="true"
+ required="true"
+ editable="true"
+ bkcolor="0xFFFFFF"
+  fontsize="12"
+  fontname="Arial"
+  fontcolor="0x000000"
+></textarea>
+
+<submitbutton
+ name="Submit Button"
+ x="8"
+ y="292"
+ w="173"
+ h="20"
+ label="Send My Message"
+ fontname="Georgia"
+ fontcolor="0x000000"
+  fontsize="12"
+></submitbutton>
+
+<resetbutton
+ name="Reset Button"
+ x="200"
+ y="292"
+ w="185"
+ h="21"
+ label="Reset"
+ fontname="Arial"
+ fontcolor="0x000000"
+  fontsize="12"
+></resetbutton>
+
+<label
+ name="My Text 1"
+ x="196"
+ y="100"
+ w="109"
+ h="16"
+ text="Your Message:"
+ fontbold="bold"
+  fontname="Georgia"
+  fontcolor="0x00BBEA"
+  fontsize="13"
+></label>
+
+<label
+ name="My Text 2"
+ x="8"
+ y="160"
+ w="63"
+ h="16"
+ text="Subject:"
+ fontbold="bold"
+  fontname="Georgia"
+  fontcolor="0x00BBEA"
+  fontsize="13"
+></label>
+
+<label
+ name="My Text 3"
+ x="8"
+ y="100"
+ w="157"
+ h="16"
+ text="Your E-Mail Address:"
+ fontbold="bold"
+  fontname="Georgia"
+  fontcolor="0x00BBEA"
+  fontsize="13"
+></label>
+
+<label
+ name="My Text 4"
+ x="8"
+ y="44"
+ w="91"
+ h="16"
+ text="Your Name:"
+ fontbold="bold"
+  fontname="Georgia"
+  fontcolor="0x00BBEA"
+  fontsize="13"
+></label>
+
+<label
+ name="My Text 5"
+ x="16"
+ y="12"
+ w="222"
+ h="23"
+ text="Contact Our Company"
+ fontbold="bold"
+  fontname="Georgia"
+  fontcolor="0x633232"
+  fontsize="19"
+></label>
+
+<label
+ name="My Text 6"
+ x="8"
+ y="220"
+ w="78"
+ h="16"
+ text="Phone No:"
+ fontbold="bold"
+  fontname="Georgia"
+  fontcolor="0x00BBEA"
+  fontsize="13"
+></label>
+
+</form>
